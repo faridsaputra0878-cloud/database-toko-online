@@ -11,8 +11,8 @@ Nama       : Fajri
 NIM        :
 Kelas      : 2TI02
 
-Nama       : Muhammad Farid
-Kelas      :
+Nama       : Muhammad Farid saputra
+NIM        :2522105068
 Kelas      : 2TI02
 
 
