@@ -12,7 +12,7 @@ NIM        :
 Kelas      : 2TI02
 
 Nama       : Muhammad Farid
-Kelas      :
+NIM        : 2522105068
 Kelas      : 2TI02
 
 
